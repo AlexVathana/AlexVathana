@@ -82,7 +82,6 @@ A configurable memory hierarchy simulator for studying architectural performance
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 
 ### GPU Computing & AI
 
@@ -90,7 +89,6 @@ A configurable memory hierarchy simulator for studying architectural performance
 ![Triton](https://img.shields.io/badge/Triton-222222?style=for-the-badge)
 ![cuBLAS](https://img.shields.io/badge/cuBLAS-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 ![cuDNN](https://img.shields.io/badge/cuDNN-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![ROCm](https://img.shields.io/badge/ROCm%20%2F%20HIP-ED1C24?style=for-the-badge&logo=amd&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![NVIDIA Warp](https://img.shields.io/badge/NVIDIA_Warp-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 
@@ -106,7 +104,6 @@ A configurable memory hierarchy simulator for studying architectural performance
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Slurm](https://img.shields.io/badge/Slurm-0071C5?style=for-the-badge)
 ![Nsight Compute](https://img.shields.io/badge/Nsight_Compute-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![NVTX](https://img.shields.io/badge/NVTX-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 
 ### Development Tools
 
