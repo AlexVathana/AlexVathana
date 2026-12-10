@@ -1,5 +1,5 @@
 
-# Alex Vathana 👋
+# Alex Vathana 
 
 ### GPU Computing | HPC | AI Infrastructure | Compiler Engineering
 
@@ -7,9 +7,59 @@
 
 I develop and optimize high-performance computational systems at the intersection of computer architecture, parallel computing, and artificial intelligence.
 
-My primary interests are GPU programming, compiler infrastructure, and hardware-aware performance engineering, with an emphasis on building efficient computational systems that power modern AI workloads.
+My focus is on GPU programming, compiler infrastructure, and hardware-aware performance engineering for modern AI workloads.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pvathana/)
+
+---
+
+## Featured Projects
+
+### [CUDA SGEMM Kernel Optimization](https://github.com/AlexVathana/sgemm_cuda/tree/main)
+
+**C++ | CUDA | cuBLAS | GPU Performance Engineering**
+
+High-performance CUDA matrix multiplication kernels designed to maximize computational throughput and memory efficiency.
+
+| Performance Metric | Result |
+|---|---:|
+| Computational Throughput | **21.8 TFLOP/s** |
+| Relative to NVIDIA cuBLAS | **~94%** |
+| Throughput Improvement over Naive Kernel | **50×+** |
+| Kernel Implementations Benchmarked | **10+** |
+
+- Implemented warp-level and thread-level tiling.
+- Optimized shared memory utilization and register blocking.
+- Implemented vectorized memory access and memory coalescing.
+- Benchmarked performance on 4096 × 4096 matrices.
+
+### [Memory Hierarchy Simulator](https://github.com/AlexVathana/memory-hierarchy)
+
+**C++ | Computer Architecture | Memory Systems**
+
+A configurable memory hierarchy simulator for studying architectural performance and memory access behavior.
+
+- Models cache hierarchies and translation lookaside buffers (TLBs).
+- Explores virtual memory and address translation.
+- Investigates cache configurations and memory access behavior.
+
+## Additional Engineering Projects
+
+### MLIR Compiler Optimization for AI Workloads
+
+**C++ | MLIR | LLVM**
+
+- Implemented custom compiler optimization passes using RewritePattern and PatternRewriter.
+- Performed constant folding and redundant operation elimination in the arith and linalg dialects.
+- Developed regression tests using FileCheck and LLVM's lit testing framework.
+
+### CUDA Image Processing Optimization
+
+**C++ | CUDA | Nsight Compute**
+
+- Developed GPU-accelerated image processing kernels.
+- Profiled memory bandwidth and occupancy bottlenecks.
+- Achieved a **3.2× speedup** over the naive implementation through shared memory optimization.
 
 ---
 
@@ -17,21 +67,11 @@ My primary interests are GPU programming, compiler infrastructure, and hardware-
 
 | Domain | Focus Areas |
 |---|---|
-| GPU Computing | CUDA, Triton, parallel kernel development, GPU architecture, memory optimization |
-| High-Performance Computing | Supercomputing, Slurm, scalable computing, memory systems |
-| Compiler Engineering | MLIR, LLVM, IR transformations, compiler optimization, GPU code generation |
+| GPU Computing | CUDA, Triton, kernel optimization, GPU architecture |
+| High-Performance Computing | Supercomputing, Slurm, parallel computing |
+| Compiler Engineering | MLIR, LLVM, IR transformations, GPU code generation |
 | AI Infrastructure | Deep learning acceleration, LLM inference, kernel fusion |
-| Computer Architecture | Memory hierarchy, cache systems, hardware-aware performance engineering |
-
-## Engineering Highlights
-
-| Performance Metric | Result |
-|---|---:|
-| Custom CUDA SGEMM Throughput | **21.8 TFLOP/s** |
-| Performance Relative to NVIDIA cuBLAS | **~94%** |
-| SGEMM Throughput Improvement over Naive Kernel | **50×+** |
-| CUDA Image Processing Speedup | **3.2×** |
-| CUDA Kernel Implementations Benchmarked | **10+** |
+| Computer Architecture | Memory hierarchy, cache systems, hardware-aware optimization |
 
 ## Technical Stack
 
@@ -42,7 +82,7 @@ My primary interests are GPU programming, compiler infrastructure, and hardware-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 
 ### GPU Computing & AI
 
@@ -80,60 +120,34 @@ My primary interests are GPU programming, compiler infrastructure, and hardware-
 ## Professional & Research Experience
 
 ### San Diego Supercomputer Center (SDSC) — CAIDA
+
 **HPC & Network Intern | June 2026 – August 2026**
 
-- Utilized the SDSC Expanse supercomputer to analyze large-scale Internet measurement datasets.
-- Developed scalable Python data-processing workflows.
-- Worked with Slurm, caching mechanisms, radix-tree indexing, and Internet-scale datasets.
-- Developed experience in HPC data management, storage I/O, and performance optimization.
+- Utilized the Expanse supercomputer for Internet-scale data analysis.
+- Developed scalable Python data-processing workflows using Slurm, caching, and radix-tree indexing.
 
 ### University of Tennessee
+
 **Robotic Simulation Research | December 2025 – March 2026**
 
 - Developed GPU-accelerated deformable object simulations using NVIDIA Warp.
-- Implemented parallel kernels for particle dynamics and mesh collision handling.
-- Modeled soft-body contact using Position-Based Dynamics (PBD).
+- Implemented parallel kernels for particle dynamics and mesh collision handling using Position-Based Dynamics (PBD).
 
 ### Makerbox
+
 **Embedded Systems Research Intern | January 2025 – March 2025**
 
 - Developed C++ software for ESP32 devices using LoRaWAN communication.
-- Worked on routing algorithms and connectivity for embedded wireless networks.
-
----
-
-## Featured Projects
-
-### [CUDA SGEMM Kernel Optimization](https://github.com/AlexVathana/sgemm_cuda/tree/main)
-
-**C++ | CUDA | cuBLAS | GPU Performance Engineering**
-
-Development and optimization of high-performance matrix multiplication kernels for neural network workloads.
-
-- Achieved approximately 21.8 TFLOP/s on 4096 × 4096 matrices.
-- Reached approximately 94% of NVIDIA cuBLAS throughput.
-- Achieved over 50× higher throughput than a naive CUDA kernel.
-- Benchmarked more than 10 CUDA kernel implementations.
-- Implemented warp-level tiling, thread-level tiling, shared memory optimization, register blocking, and vectorized memory access.
-
-### [Memory Hierarchy Simulator](https://github.com/AlexVathana/memory-hierarchy)
-
-**C++ | Computer Architecture | Memory Systems**
-
-A configurable memory hierarchy simulator for studying memory access behavior and architectural performance.
-
-- Models cache hierarchies and translation lookaside buffers (TLBs).
-- Explores virtual memory and address translation.
-- Investigates cache configurations and memory access behavior.
+- Worked on routing algorithms for embedded wireless networks.
 
 ---
 
 ## Research Interests
 
 - GPU architecture and microarchitecture
-- High-performance parallel computing
 - AI training and inference acceleration
-- GPU compiler infrastructure
+- GPU compilers and code generation
+- High-performance computing systems
 - Memory hierarchy and bandwidth optimization
 - Workload-aware kernel fusion
 - Hardware-software co-design
@@ -143,5 +157,3 @@ A configurable memory hierarchy simulator for studying memory access behavior an
 Exploring techniques to reduce GPU memory traffic and improve AI inference performance through workload-aware CUDA kernel fusion and compiler-level optimization.
 
 ---
-
-*Building efficient computational systems that power the next generation of AI.*
