@@ -1,18 +1,21 @@
 
-# Hi, I'm Alex Vathana 👋
+# Alex Vathana 👋
 
-### GPU Computing | AI Infrastructure | Compiler Engineering
+### GPU Computing | AI Infrastructure | Compiler Engineering | HPC
 
-I build and optimize high-performance software for GPUs and AI workloads, with a focus on parallel computing, compiler optimization, and hardware-aware performance engineering.
+I develop and optimize high-performance software for GPUs and AI workloads, with a focus on parallel computing, compiler optimization, and hardware-aware performance engineering.
 
-My interests lie at the intersection of software, computer architecture, and artificial intelligence — developing the computational infrastructure that powers modern AI systems.
+My interests lie at the intersection of computer architecture, systems programming, and artificial intelligence — building the computational infrastructure that powers modern AI systems.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pvathana/)
 
 ## Technical Focus
 
-- **GPU Computing:** CUDA programming, kernel optimization, shared memory, memory coalescing, and occupancy.
-- **Compiler Engineering:** MLIR, LLVM, compiler optimization passes, and GPU code generation.
-- **AI Infrastructure:** Neural network acceleration, LLM inference, and kernel fusion.
-- **High-Performance Computing:** Parallel programming, performance profiling, and hardware-aware optimization.
+- **GPU Computing:** CUDA programming, kernel optimization, memory coalescing, shared memory, and occupancy.
+- **Compiler Engineering:** MLIR, LLVM, intermediate representations, compiler optimization, and GPU code generation.
+- **AI Infrastructure:** Neural network acceleration, LLM inference optimization, and kernel fusion.
+- **Computer Architecture:** Memory hierarchy, cache systems, and hardware-aware optimization.
+- **High-Performance Computing:** Parallel programming, performance profiling, and computational efficiency.
 
 ## Languages
 
@@ -33,6 +36,8 @@ My interests lie at the intersection of software, computer architecture, and art
 
 ![MLIR](https://img.shields.io/badge/MLIR-654FF0?style=for-the-badge)
 ![LLVM](https://img.shields.io/badge/LLVM-262D3A?style=for-the-badge&logo=llvm&logoColor=white)
+![FileCheck](https://img.shields.io/badge/FileCheck-262D3A?style=for-the-badge)
+![LLVM lit](https://img.shields.io/badge/LLVM_lit-262D3A?style=for-the-badge)
 
 ## Development & Performance Tools
 
@@ -40,28 +45,41 @@ My interests lie at the intersection of software, computer architecture, and art
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Nsight Compute](https://img.shields.io/badge/Nsight_Compute-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![FileCheck](https://img.shields.io/badge/FileCheck-262D3A?style=for-the-badge)
-![Lit](https://img.shields.io/badge/LLVM_lit-262D3A?style=for-the-badge)
+![NVTX](https://img.shields.io/badge/NVTX-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ## Featured Projects
 
-| Project | Description |
-|---|---|
-| CUDA SGEMM Optimization | Custom CUDA matrix multiplication kernels achieving approximately 21.8 TFLOP/s and 94% of cuBLAS throughput on 4096 × 4096 matrices. |
-| MLIR Compiler Optimization | Custom compiler optimization passes for constant folding and redundant operation elimination. |
-| MLIR GPU Code Generation | Lowering MLIR GPU kernels to AMDGPU LLVM IR and executing them through the HIP runtime. |
-| GPU Neural Network Inference | cuBLAS-accelerated MLP inference achieving approximately 10× speedup over a CPU implementation. |
-| CUDA Image Processing | GPU kernel optimization using Nsight Compute, memory coalescing, and shared memory. |
-| GPU Deformable Object Simulation | Parallel soft-body simulation using NVIDIA Warp and Position-Based Dynamics. |
+### [CUDA SGEMM Kernel Optimization](https://github.com/AlexVathana/sgemm_cuda)
+
+**C++ | CUDA | cuBLAS | GPU Performance Engineering**
+
+Development and optimization of custom GPU matrix multiplication kernels to maximize computational throughput and memory efficiency.
+
+- Achieved approximately **21.8 TFLOP/s** on 4096 × 4096 matrices.
+- Reached approximately **94% of cuBLAS throughput**.
+- Explored shared memory tiling, register blocking, vectorized memory access, and memory coalescing.
+- Analyzed GPU performance and hardware utilization.
+
+### [Memory Hierarchy Simulator](https://github.com/AlexVathana/memory-hierarchy)
+
+**C++ | Computer Architecture | Memory Systems**
+
+A configurable memory hierarchy simulator for studying memory access behavior and computer architecture.
+
+- Simulates data caches, L2 caches, and translation lookaside buffers (TLBs).
+- Models virtual-to-physical address translation and page tables.
+- Explores configurable cache associativity, cache sizes, and write policies.
+- Analyzes memory access behavior and cache performance.
 
 ## Research Interests
 
-- GPU architecture and memory systems
+- GPU architecture and microarchitecture
+- GPU memory hierarchy and bandwidth optimization
 - Workload-aware CUDA kernel fusion
-- LLM inference optimization
-- AI compiler infrastructure
+- LLM inference and training acceleration
+- MLIR/LLVM compiler infrastructure
 - High-performance parallel computing
-- Hardware-aware performance engineering
 
 ## Current Focus
 
